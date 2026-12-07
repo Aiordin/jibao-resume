@@ -1,0 +1,33 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/**/*.jks
+android/app/**/*.keystore
+android/gradlew
+android/gradlew.bat
+android/gradle-wrapper.jar
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# 临时导出文件
+/tmp/
+*.temp
+
+# 构建产物
+*.apk
+
+# 本地维护的变更记录，不随仓库发布
+CHANGELOG.md

@@ -1,0 +1,32 @@
+name: maobu_resume
+description: "鸡煲简历 Flutter 版：Material Design 3 的开源简历制作应用，支持模板、主题定制与 PDF/PNG/Word/JSON/Markdown 导出。"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  path_provider: ^2.1.6
+  share_plus: ^13.3.1
+  image_picker: ^1.2.4
+  pdf: ^3.13.1
+  archive: ^4.7.1
+  file_selector: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+# path_provider_android 2.3.x 引入 JNI 原生构建，为保持纯 Dart/纯 Java 插件、便于手机本地编译，固定在无 JNI 的版本。
+dependency_overrides:
+  path_provider_android: 2.2.7
