@@ -27,7 +27,7 @@
 > 本项目是独立的 Flutter 实现，遵循 MIT 协议参考了原项目的产品思路与数据结构设计。原项目的后端、在线模板素材、AI 服务等不在本仓库内。原项目版权归 [猫步简历 / Hacker233](https://github.com/Hacker233/resume-design) 所有。
 
 ## 快速开始
-
+去actions下或自己编译
 ### 环境要求
 
 - Flutter **3.50+**（stable，Dart 3.14+）
@@ -55,8 +55,6 @@ flutter build apk --release --split-per-abi
 # 或生成通用 APK
 flutter build apk --release
 ```
-
-发布前请在 `android/app/build.gradle.kts` 中配置自己的签名；仓库默认使用 debug 签名以便直接运行。
 
 ### 静态检查与测试
 
