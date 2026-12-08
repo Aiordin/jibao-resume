@@ -169,7 +169,7 @@ JSON 导出使用相同的 `ResumeDoc` 结构，可直接再次导入。
 
 1. Fork 并创建分支；
 2. 运行 `flutter analyze` 与 `flutter test`；
-3. 提交前用 `flutter run` 在真机确认预览与导出；
+3. 提交前用 `flutter run` 确认所有功能正常；
 4. 在 PR 中说明改动与截图。
 
 ## 协议
